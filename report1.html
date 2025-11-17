@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Assignment 1 report</title>
+</head>
+<body>
+		<style>
+			img {
+				width: 80%;
+			}
+		</style>
+		<h1>Assignment 1 report</h1>
+		<h2>1. Theoretical part</h2>
+		<h3>1.1 ISO/OSI model</h3>
+		<div>
+			<table>
+				<tr>
+					<th>Layer</th>
+					<th>Name</th>
+					<th>Function</th>
+				</tr>
+				<tr>
+					<td>7</td>
+					<td>Application</td>
+					<td>User-level protocols (HTTP, FTP, DNS)</td>
+				</tr>
+				<tr>
+					<td>6</td>
+					<td>Presentation</td>
+					<td>Formatting, encryption (TLS, MIME)</td>
+				</tr>
+				<tr>
+					<td>5</td>
+					<td>Session</td>
+					<td>Session management (SIP, NetBIOS)</td>
+				</tr>
+				<tr>
+					<td>4</td>
+					<td>Transport</td>
+					<td>Reliable/unreliable delivery (TCP, UDP)</td>
+				</tr>
+				<tr>
+					<td>3</td>
+					<td>Network</td>
+					<td>Routing and addressing (IPv4, IPv6, ICMP)</td>
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>Data Link</td>
+					<td>Framing, MAC addressing (Ethernet, ARP, Wi-Fi)</td>
+				</tr>
+				<tr>
+					<td>1</td>
+					<td>Physical</td>
+					<td>Transmission medium (RS-232, USB, fiber)</td>
+				</tr>
+			</table>
+		</div>
+		<h3>1.2 Protocol Data Units</h3>
+		<div>
+			<table>
+				<tr>
+					<th>Layer</th>
+					<th>PDU</th>
+				</tr>
+				<tr>
+					<td>7</td>
+					<td>Data</td>
+				</tr>
+				<tr>
+					<td>6</td>
+					<td>Data</td>
+				</tr>
+				<tr>
+					<td>5</td>
+					<td>Data</td>
+				</tr>
+				<tr>
+					<td>4</td>
+					<td>Segment</td>
+				</tr>
+				<tr>
+					<td>3</td>
+					<td>Packet</td>
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>Frame</td>
+				</tr>
+				<tr>
+					<td>1</td>
+					<td>Bits</td>
+				</tr>
+			</table>
+		</div>
+		<h3>1.3 Protocol assignment to OSI layers</h3>
+			<table>
+				<tr>
+				<th>Protocol</th>
+				<th>Assigned OSI layer</th>
+				</tr>
+				<tr>
+				<td>ARP</td>
+				<td>Data Link (Layer 2)</td>
+				</tr>
+				<tr>
+				<td>Bluetooth</td>
+				<td>Physical, Data Link, Transport & Presentation (L1,L2,L4,L7)</td>
+				</tr>
+				<tr>
+				<td>DHCP</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+			    <tr>
+				<td>DNS</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+				<tr>
+				<td>FTP</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+				<tr>
+				<td>HTTP</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+				<tr>
+				<td>ICMP</td>
+				<td>Network (Layer 3)</td>
+				</tr>
+				<tr>
+				<td>IEEE 1394 (FireWire)</td>
+				<td>Physical & Data Link(L1,L2)</td>
+				</tr>
+				<tr>
+				<td>IEEE 802.11</td>
+				<td>Data Link & Physical (L2 & L1)</td>
+				</tr>
+				<tr>
+				<td>IGMP</td>
+				<td>Network (Layer 3)</td>
+				</tr>
+				<tr>
+				<td>IPv4</td>
+				<td>Network (Layer 3)</td>
+				</tr>
+				<tr>
+				<td>IPv6</td>
+				<td>Network (Layer 3)</td>
+				</tr>
+				<tr>
+				<td>L2TP</td>
+				<td>Data Link (Layer 2)</td>
+				</tr>
+				<tr>
+				<td>MIME</td>
+				<td>Presentation (Layer 6)</td>
+				</tr>
+				<tr>
+				<td>NetBIOS</td>
+				<td>Session (Layer 5)</td>
+				</tr>
+				<tr>
+				<td>NNTP</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+				<tr>
+				<td>RS-232</td>
+				<td>Physical (Layer 1)</td>
+				</tr>
+				<tr>
+				<td>RS-449</td>
+				<td>Physical (Layer 1)</td>
+				</tr>
+				<tr>
+				<td>RTP</td>
+				<td>Transport(Layer 4)</td>
+				</tr>
+				<tr>
+				<td>SIP</td>
+				<td>Session (Layer 5)</td>
+				</tr>
+				<tr>
+				<td>SLIP</td>
+				<td>Data Link(Layer 2)</td>
+				</tr>
+				<tr>
+				<td>SSL</td>
+				<td>Session & Presentation (L5, L6)</td>
+				</tr>
+				<tr>
+				<td>TCP</td>
+				<td>Transport (Layer 4)</td>
+				</tr>
+				<tr>
+				<td>Telnet</td>
+				<td>Application (Layer 7)</td>
+				</tr>
+				<tr>
+				<td>TLS</td>
+				<td>Session & Presentation (L5, L6)</td>
+				</tr>
+				<tr>
+				<td>UDP</td>
+				<td>Transport (Layer 4)</td>
+				</tr>
+				<tr>
+				<td>USB</td>
+				<td>Physical & Data Link (L1 & L2)</td>
+				</tr>
+			</table>
+			<h2>2. Practical part</h2>
+			<h3>2.1</h3>
+			<div>
+				<p>Protocols involved in this communication: <br>
+				DNS - Application (Layer 7)<br>
+				ICMP - Network (Layer 3)<br>
+				</p>
+				<img src="task1.png">
+			</div>
+			<h3>2.2</h3>
+			<div>
+				<p>
+					Protocols involved in this communication: <br>
+					DNS, SSHv2 - Application (Layer 7)<br>
+					TCP -  Transport (Layer 4)<br>
+				</p>
+				<img src="task2.png">
+			</div>
+			<h3>2.3</h3>
+			<div>
+				<p>
+					Protocols involved in this communication: <br>
+					DNS - Application (Layer 7)<br>
+					TLSv1.3 - Presentation (Layer 6)<br>
+					TCP - Transport (Layer 4)<br>
+					</p>
+				<img src="task3.png">
+			</div>
+			<h3>2.4</h3>
+			<div>
+				<p>
+					Protocols involved in this communication: <br>
+					DNS - Application (Layer 7)<br>
+					TLSv1.2 - Presentation (Layer 6)<br>
+					TCP - Transport (Layer 4)<br>
+				</p>
+				<img src="task4.png">
+			</div>
+			<footer>
+				Website created by Bartosz Pieniak and Antoni Jankowski
+			</footer>
+</body>
+</html>
